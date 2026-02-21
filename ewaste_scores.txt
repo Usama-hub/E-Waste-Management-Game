@@ -1,0 +1,18 @@
+Player: usama
+Score: 20
+Correct: 4/13
+Accuracy: 30.7692%
+----------------------------
+Player: usama
+Score: 0
+Correct: 0/0
+----------------------------
+yasir 80
+ali 65
+hamza 95
+hamza 40
+ali 125
+usama 75
+ghulamullah 90
+awais 25
+usama -20

@@ -1,0 +1,45 @@
+# E-Waste Quiz Questions File
+# Format:
+# QUESTION TEXT
+# OPTION 1
+# OPTION 2
+# OPTION 3
+# OPTION 4
+# CORRECT_ANSWER_NUMBER (1-4)
+# (blank line between questions)
+
+What percentage of e-waste is properly recycled globally?
+Less than 20%
+About 50%
+More than 70%
+Nearly 100%
+1
+
+Which component in old electronics contains toxic lead?
+Plastic casing
+CRT screens
+USB cables
+Power buttons
+2
+
+What valuable metal can be recovered from smartphones?
+Aluminum
+Gold
+Iron
+Silver
+2
+
+How long does it take for e-waste to decompose in landfills?
+1 year
+10 years
+Thousands of years
+Never decomposes
+3
+
+What should you do before recycling a phone?
+Remove the battery
+Delete all data
+Break the screen
+Paint it
+2
+

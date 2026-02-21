@@ -1,0 +1,15 @@
+# E-Waste Items File
+# Format: TYPE|NAME|DESCRIPTION
+# TYPE can be: Hazardous, Recyclable, General
+
+Hazardous|Lithium Battery|Contains toxic chemicals and can explode
+Hazardous|CRT Monitor|Contains lead and other hazardous materials
+Hazardous|Printer Ink Cartridge|Contains chemical residues
+Hazardous|Fluorescent Bulb|Contains mercury vapor
+Recyclable|Aluminum Keyboard|Metal parts can be melted down and reused
+Recyclable|Smartphone|Contains valuable metals like gold and copper
+Recyclable|Copper Wire|Pure metal, highly recyclable
+Recyclable|Laptop|Multiple recyclable components inside
+Recyclable|Metal USB Drive|Contains recyclable circuit boards and metals
+General|Mouse Pad|Non-electronic fabric and rubber item
+General|Plastic Phone Case|Minimal electronic components
